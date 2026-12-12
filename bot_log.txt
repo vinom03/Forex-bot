@@ -1,17 +1,3 @@
-↩️ تأكيد: تم إرسال المنشور 201 كرد حقيقي على رسالتك رقم 6911 بقناتك ✅
-✅ تم نسخ المنشور 201 بنجاح
---- 2026-12-05 01:12:44 UTC ---
-==================================================
-🤖 البوت اشتغل - يتحقق من منشورات جديدة...
-📍 يراقب من المنشور رقم: 201
-ℹ️ ما فيه منشورات جديدة هالمرة.
---- 2026-12-05 09:03:24 UTC ---
-==================================================
-🤖 البوت اشتغل - يتحقق من منشورات جديدة...
-📍 يراقب من المنشور رقم: 201
-ℹ️ ما فيه منشورات جديدة هالمرة.
---- 2026-12-05 17:54:02 UTC ---
-==================================================
 🤖 البوت اشتغل - يتحقق من منشورات جديدة...
 📍 يراقب من المنشور رقم: 201
 ℹ️ ما فيه منشورات جديدة هالمرة.
@@ -298,3 +284,17 @@
 🤖 البوت اشتغل - يتحقق من منشورات جديدة...
 📍 يراقب من المنشور رقم: 222
 ℹ️ ما فيه منشورات جديدة هالمرة.
+--- 2026-12-12 11:10:57 UTC ---
+==================================================
+🤖 البوت اشتغل - يتحقق من منشورات جديدة...
+📍 يراقب من المنشور رقم: 222
+📊 عدد المنشورات الجديدة: 1
+🔄 معالجة المنشور رقم 223...
+ℹ️ المصدر ما سوى أي توقيع بهالمنشور - راح يترسل نظيف بدون توقيع
+✏️ تم تنظيف نص المنشور 223 (حذف توقيع المصدر إن وجد)
+⚠️ محاولة 1/2 فشلت (ترجمة المنشور 223): Server Error: You made too many requests to the server.According to google, you are allowed to make 5 requests per secondand up to 200k requests per day. You can wait and try again later oryou can try the translate_batch function
+⚠️ محاولة 2/2 فشلت (ترجمة المنشور 223): Server Error: You made too many requests to the server.According to google, you are allowed to make 5 requests per secondand up to 200k requests per day. You can wait and try again later oryou can try the translate_batch function
+⚠️ فشلت ترجمة المنشور 223 - راح يترسل بالإنجليزي كما هو (Server Error: You made too many requests to the server.According to google, you are allowed to make 5 requests per secondand up to 200k requests per day. You can wait and try again later oryou can try the translate_batch function)
+   ↳ رد تيليجرام (نص): 200 {"ok":true,"result":{"message_id":6934,"from":{"id":8793085314,"is_bot":true,"first_name":"Forex Gold Forward Bot","username":"ForexGoldForward_bot"},"chat":{"id":-1002141156918,"title":"Crypto","user
+📤 تم إرسال المنشور 223 كنص فقط (بدون صورة)
+✅ تم نسخ المنشور 223 بنجاح
