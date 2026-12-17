@@ -1,30 +1,3 @@
-📍 يراقب من المنشور رقم: 212
-📊 عدد المنشورات الجديدة: 1
-🔄 معالجة المنشور رقم 213...
-ℹ️ المصدر ما سوى أي توقيع بهالمنشور - راح يترسل نظيف بدون توقيع
-✏️ تم تنظيف نص المنشور 213 (حذف توقيع المصدر إن وجد)
-⚠️ محاولة 1/2 فشلت (ترجمة المنشور 213): Server Error: You made too many requests to the server.According to google, you are allowed to make 5 requests per secondand up to 200k requests per day. You can wait and try again later oryou can try the translate_batch function
-⚠️ محاولة 2/2 فشلت (ترجمة المنشور 213): Server Error: You made too many requests to the server.According to google, you are allowed to make 5 requests per secondand up to 200k requests per day. You can wait and try again later oryou can try the translate_batch function
-⚠️ فشلت ترجمة المنشور 213 - راح يترسل بالإنجليزي كما هو (Server Error: You made too many requests to the server.According to google, you are allowed to make 5 requests per secondand up to 200k requests per day. You can wait and try again later oryou can try the translate_batch function)
-↩️ المنشور 213 رد على المنشور 209 (بقناتك: 6920)
-   ↳ رد تيليجرام (صورة): 200 {"ok":true,"result":{"message_id":6924,"from":{"id":8793085314,"is_bot":true,"first_name":"Forex Gold Forward Bot","username":"ForexGoldForward_bot"},"chat":{"id":-1002141156918,"title":"Crypto","user
-📤 تم إرسال المنشور 213 مع صورة واحدة
-↩️ تأكيد: تم إرسال المنشور 213 كرد حقيقي على رسالتك رقم 6920 بقناتك ✅
-✅ تم نسخ المنشور 213 بنجاح
---- 2026-12-08 23:48:24 UTC ---
-==================================================
-🤖 البوت اشتغل - يتحقق من منشورات جديدة...
-📍 يراقب من المنشور رقم: 213
-📊 عدد المنشورات الجديدة: 3
-🔄 معالجة المنشور رقم 214...
-ℹ️ المصدر ما سوى أي توقيع بهالمنشور - راح يترسل نظيف بدون توقيع
-✏️ تم تنظيف نص المنشور 214 (حذف توقيع المصدر إن وجد)
-⚠️ محاولة 1/2 فشلت (ترجمة المنشور 214): Server Error: You made too many requests to the server.According to google, you are allowed to make 5 requests per secondand up to 200k requests per day. You can wait and try again later oryou can try the translate_batch function
-⚠️ محاولة 2/2 فشلت (ترجمة المنشور 214): Server Error: You made too many requests to the server.According to google, you are allowed to make 5 requests per secondand up to 200k requests per day. You can wait and try again later oryou can try the translate_batch function
-⚠️ فشلت ترجمة المنشور 214 - راح يترسل بالإنجليزي كما هو (Server Error: You made too many requests to the server.According to google, you are allowed to make 5 requests per secondand up to 200k requests per day. You can wait and try again later oryou can try the translate_batch function)
-↩️ المنشور 214 رد على المنشور 212 (بقناتك: 6923)
-   ↳ رد تيليجرام (نص): 200 {"ok":true,"result":{"message_id":6925,"from":{"id":8793085314,"is_bot":true,"first_name":"Forex Gold Forward Bot","username":"ForexGoldForward_bot"},"chat":{"id":-1002141156918,"title":"Crypto","user
-📤 تم إرسال المنشور 214 كنص فقط (بدون صورة)
 ↩️ تأكيد: تم إرسال المنشور 214 كرد حقيقي على رسالتك رقم 6923 بقناتك ✅
 ✅ تم نسخ المنشور 214 بنجاح
 🔄 معالجة المنشور رقم 215...
@@ -298,3 +271,30 @@
 📤 تم إرسال المنشور 234 مع صورة واحدة
 ↩️ تأكيد: تم إرسال المنشور 234 كرد حقيقي على رسالتك رقم 6944 بقناتك ✅
 ✅ تم نسخ المنشور 234 بنجاح
+--- 2026-12-17 14:15:50 UTC ---
+==================================================
+🤖 البوت اشتغل - يتحقق من منشورات جديدة...
+📍 يراقب من المنشور رقم: 234
+📊 عدد المنشورات الجديدة: 2
+🔄 معالجة المنشور رقم 235...
+🔏 المصدر سوى توقيعه بهالمنشور - راح يُحذف ويُضاف توقيعك بدله بعد الترجمة
+✏️ تم تنظيف نص المنشور 235 (حذف توقيع المصدر إن وجد)
+⚠️ محاولة 1/2 فشلت (ترجمة المنشور 235): Server Error: You made too many requests to the server.According to google, you are allowed to make 5 requests per secondand up to 200k requests per day. You can wait and try again later oryou can try the translate_batch function
+⚠️ محاولة 2/2 فشلت (ترجمة المنشور 235): Server Error: You made too many requests to the server.According to google, you are allowed to make 5 requests per secondand up to 200k requests per day. You can wait and try again later oryou can try the translate_batch function
+⚠️ فشلت ترجمة المنشور 235 - راح يترسل بالإنجليزي كما هو (Server Error: You made too many requests to the server.According to google, you are allowed to make 5 requests per secondand up to 200k requests per day. You can wait and try again later oryou can try the translate_batch function)
+↩️ المنشور 235 رد على المنشور 225 (بقناتك: 6936)
+   ↳ رد تيليجرام (صورة): 200 {"ok":true,"result":{"message_id":6946,"from":{"id":8793085314,"is_bot":true,"first_name":"Forex Gold Forward Bot","username":"ForexGoldForward_bot"},"chat":{"id":-1002141156918,"title":"Crypto","user
+📤 تم إرسال المنشور 235 مع صورة واحدة
+↩️ تأكيد: تم إرسال المنشور 235 كرد حقيقي على رسالتك رقم 6936 بقناتك ✅
+✅ تم نسخ المنشور 235 بنجاح
+🔄 معالجة المنشور رقم 236...
+🔏 المصدر سوى توقيعه بهالمنشور - راح يُحذف ويُضاف توقيعك بدله بعد الترجمة
+✏️ تم تنظيف نص المنشور 236 (حذف توقيع المصدر إن وجد)
+⚠️ محاولة 1/2 فشلت (ترجمة المنشور 236): Server Error: You made too many requests to the server.According to google, you are allowed to make 5 requests per secondand up to 200k requests per day. You can wait and try again later oryou can try the translate_batch function
+⚠️ محاولة 2/2 فشلت (ترجمة المنشور 236): Server Error: You made too many requests to the server.According to google, you are allowed to make 5 requests per secondand up to 200k requests per day. You can wait and try again later oryou can try the translate_batch function
+⚠️ فشلت ترجمة المنشور 236 - راح يترسل بالإنجليزي كما هو (Server Error: You made too many requests to the server.According to google, you are allowed to make 5 requests per secondand up to 200k requests per day. You can wait and try again later oryou can try the translate_batch function)
+↩️ المنشور 236 رد على المنشور 234 (بقناتك: 6945)
+   ↳ رد تيليجرام (صورة): 200 {"ok":true,"result":{"message_id":6947,"from":{"id":8793085314,"is_bot":true,"first_name":"Forex Gold Forward Bot","username":"ForexGoldForward_bot"},"chat":{"id":-1002141156918,"title":"Crypto","user
+📤 تم إرسال المنشور 236 مع صورة واحدة
+↩️ تأكيد: تم إرسال المنشور 236 كرد حقيقي على رسالتك رقم 6945 بقناتك ✅
+✅ تم نسخ المنشور 236 بنجاح
