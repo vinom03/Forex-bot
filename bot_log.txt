@@ -1,8 +1,3 @@
-⚠️ فشلت ترجمة المنشور 230 - راح يترسل بالإنجليزي كما هو (Server Error: You made too many requests to the server.According to google, you are allowed to make 5 requests per secondand up to 200k requests per day. You can wait and try again later oryou can try the translate_batch function)
-↩️ المنشور 230 رد على المنشور 229 (بقناتك: 6940)
-   ↳ رد تيليجرام (نص): 200 {"ok":true,"result":{"message_id":6941,"from":{"id":8793085314,"is_bot":true,"first_name":"Forex Gold Forward Bot","username":"ForexGoldForward_bot"},"chat":{"id":-1002141156918,"title":"Crypto","user
-📤 تم إرسال المنشور 230 كنص فقط (بدون صورة)
-↩️ تأكيد: تم إرسال المنشور 230 كرد حقيقي على رسالتك رقم 6940 بقناتك ✅
 ✅ تم نسخ المنشور 230 بنجاح
 🔄 معالجة المنشور رقم 231...
 ℹ️ المصدر ما سوى أي توقيع بهالمنشور - راح يترسل نظيف بدون توقيع
@@ -298,3 +293,8 @@
    ↳ رد تيليجرام (ألبوم): 200 {"ok":true,"result":[{"message_id":6956,"from":{"id":8793085314,"is_bot":true,"first_name":"Forex Gold Forward Bot","username":"ForexGoldForward_bot"},"chat":{"id":-1002141156918,"title":"Crypto","use
 📤 تم إرسال المنشور 244 مع ألبوم من 2 صور
 ✅ تم نسخ المنشور 244 بنجاح
+--- 2026-12-23 08:24:31 UTC ---
+==================================================
+🤖 البوت اشتغل - يتحقق من منشورات جديدة...
+📍 يراقب من المنشور رقم: 244
+ℹ️ ما فيه منشورات جديدة هالمرة.
