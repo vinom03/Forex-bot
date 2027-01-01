@@ -1,8 +1,3 @@
-✏️ تم تنظيف نص المنشور 248 (حذف توقيع المصدر إن وجد)
-⚠️ محاولة 1/2 فشلت (ترجمة المنشور 248): Server Error: You made too many requests to the server.According to google, you are allowed to make 5 requests per secondand up to 200k requests per day. You can wait and try again later oryou can try the translate_batch function
-⚠️ محاولة 2/2 فشلت (ترجمة المنشور 248): Server Error: You made too many requests to the server.According to google, you are allowed to make 5 requests per secondand up to 200k requests per day. You can wait and try again later oryou can try the translate_batch function
-⚠️ فشلت ترجمة المنشور 248 - راح يترسل بالإنجليزي كما هو (Server Error: You made too many requests to the server.According to google, you are allowed to make 5 requests per secondand up to 200k requests per day. You can wait and try again later oryou can try the translate_batch function)
-↩️ المنشور 248 رد على المنشور 242 (بقناتك: 6953)
    ↳ رد تيليجرام (صورة): 200 {"ok":true,"result":{"message_id":6960,"from":{"id":8793085314,"is_bot":true,"first_name":"Forex Gold Forward Bot","username":"ForexGoldForward_bot"},"chat":{"id":-1002141156918,"title":"Crypto","user
 📤 تم إرسال المنشور 248 مع صورة واحدة
 ↩️ تأكيد: تم إرسال المنشور 248 كرد حقيقي على رسالتك رقم 6953 بقناتك ✅
@@ -294,6 +289,11 @@
 📍 يراقب من المنشور رقم: 260
 ℹ️ ما فيه منشورات جديدة هالمرة.
 --- 2027-01-01 12:37:44 UTC ---
+==================================================
+🤖 البوت اشتغل - يتحقق من منشورات جديدة...
+📍 يراقب من المنشور رقم: 260
+ℹ️ ما فيه منشورات جديدة هالمرة.
+--- 2027-01-01 20:27:58 UTC ---
 ==================================================
 🤖 البوت اشتغل - يتحقق من منشورات جديدة...
 📍 يراقب من المنشور رقم: 260
